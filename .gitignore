@@ -1,0 +1,4 @@
+# No credentials or sensitive files here,
+# but keeping it clean just in case
+*.log
+.DS_Store
